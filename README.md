@@ -14,7 +14,7 @@
   <a href="https://github.com/285878535/EyeBreather/releases">
     <img src="https://img.shields.io/github/v/release/285878535/EyeBreather?style=flat-square" alt="Release">
   </a>
-  <img src="https://img.shields.io/badge/platform-macOS%2014%2B-blue?style=flat-square" alt="Platform">
+  <img src="https://img.shields.io/badge/platform-macOS%2013.4%2B-blue?style=flat-square" alt="Platform">
   <img src="https://img.shields.io/badge/Swift-5.9-orange?style=flat-square" alt="Swift">
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License">
 </p>
@@ -81,7 +81,7 @@ Frosted glass · Liquid glass (macOS 26 style) · Desktop wallpaper · Dark · E
 
 ### Requirements
 
-- macOS 14.0 (Sonoma) or later
+- macOS 13.4 (Ventura) or later
 - Apple Silicon or Intel
 
 ### Install
@@ -172,7 +172,7 @@ Swift 5.9 + SwiftUI · pure native, no third-party dependencies · CoreGraphics 
 
 ### 系统要求
 
-- macOS 14.0 (Sonoma) 或更高版本
+- macOS 13.4 (Ventura) 或更高版本
 - Apple Silicon 或 Intel 处理器
 
 ### 安装
