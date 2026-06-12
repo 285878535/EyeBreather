@@ -1,0 +1,39 @@
+# Xcode
+build/
+DerivedData/
+.derivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/
+
+# Misc
+*.swp
+*~
+
+# Build outputs
+dist/
+*.dmg
+*.profraw
+
+# Marketing materials (not for git)
+marketing/
+
+# CI workflow held back until token has the `workflow` scope
+.github/workflows/release.yml
